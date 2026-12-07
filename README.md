@@ -39,6 +39,6 @@ docker exec -i api-local python - < scripts/smoke_check.py
 ## Équipe
 | Membre | Parties réalisées |
 |---|---|
-| Membre A (nom à compléter) | API (routes, données, tests), pipeline PR |
-| Membre B (nom à compléter) | Page web, Dockerfile, pipeline dev, README |
-| Membre C (nom à compléter) | Smoke tests, pipeline release, dépôt (.gitignore, .gitattributes) |
+| Membre A israa khlil | API (routes, données, tests), pipeline PR |
+| Membre B elaa harzellawi | Page web, Dockerfile, pipeline dev, README |
+| Membre C nechi amal| Smoke tests, pipeline release, dépôt (.gitignore, .gitattributes) |
